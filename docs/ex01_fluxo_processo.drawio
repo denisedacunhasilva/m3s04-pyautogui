@@ -1,0 +1,61 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="B8-50F_meEetspyfiC5L">
+    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-4" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Início" vertex="1">
+          <mxGeometry height="80" width="80" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-6" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-3" parent="1" style="whiteSpace=wrap;html=1;" value="Acessar Portal Gupy" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-8" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-5" parent="1" style="whiteSpace=wrap;html=1;" value="Pesquisar vagas Gupy" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-10" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-7" parent="1" style="whiteSpace=wrap;html=1;" value="Copiar texto vagas" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-12" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-9" parent="1" style="whiteSpace=wrap;html=1;" value="Abrir ChatGPT" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-14" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-11" parent="1" style="whiteSpace=wrap;html=1;" value="Colar vagas e questionar quais são alinhadas ao meu perfil" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-16" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-13" parent="1" style="whiteSpace=wrap;html=1;" value="Abrir Gmail" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-18" edge="1" parent="1" source="nNQ-3xNMR_qTWZa2JpWI-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="nNQ-3xNMR_qTWZa2JpWI-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-15" parent="1" style="whiteSpace=wrap;html=1;" value="Gerar novo email com output do ChatGPTpara o email do professor Lucas" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="nNQ-3xNMR_qTWZa2JpWI-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Fim" vertex="1">
+          <mxGeometry height="80" width="80" x="800" y="650" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
