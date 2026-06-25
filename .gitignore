@@ -1,0 +1,38 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs e temporarios
+*.log
+*.tmp
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Saidas geradas por testes/automacao
+outputs/*
+!outputs/.gitkeep
+
+# Videos de teste ou gravacoes grandes
+*.mp4
+*.avi
+*.mov
+
+# Capturas temporarias
+*.webm
+
+# Planilhas temporarias, se nao fizerem parte da entrega
+~$*.xlsx
